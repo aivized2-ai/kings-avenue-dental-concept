@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kings Avenue Dental Surgery — Implants &amp; Cosmetic Dentistry in Muswell Hill</title>
+<meta name="description" content="Kings Avenue Dental Surgery in Muswell Hill, London. Dental implants, Invisalign, crowns, veneers and whitening at 41 Kings Avenue, N10 1PA. Call 020 8883 5470.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bone:#f4f1ea; --paper:#faf8f3; --ink:#16241f; --pine:#1e3a30; --moss:#4a6357;
+  --brass:#a97c3f; --line:rgba(22,36,31,.16); --line-light:rgba(244,241,234,.22);
+  --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,-apple-system,sans-serif;
+  --pad:clamp(20px,5vw,72px); --max:1440px;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bone);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--pine);color:var(--bone)}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--brass)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.04;letter-spacing:-.01em}
+h2{font-size:clamp(34px,4.6vw,62px)}
+h2 em,h1 em{font-style:italic;font-weight:300;color:var(--moss)}
+.lede{font-size:clamp(16px,1.4vw,19px);line-height:1.65;color:rgba(22,36,31,.78);max-width:34em}
+
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .4s var(--ease),border-color .4s var(--ease);border-bottom:1px solid transparent}
+header.scrolled{background:rgba(244,241,234,.92);backdrop-filter:blur(12px);border-bottom-color:var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px}
+.wordmark{font-family:var(--serif);font-size:21px;letter-spacing:.01em;line-height:1.1}
+.wordmark small{display:block;font-family:var(--sans);font-size:9.5px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--moss);margin-top:3px}
+nav.main{display:flex;gap:36px;font-size:13.5px;font-weight:500}
+nav.main a{padding:8px 0;position:relative}
+nav.main a::after{content:"";position:absolute;left:0;bottom:2px;height:1px;width:100%;background:var(--brass);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+nav.main a:hover::after{transform:scaleX(1);transform-origin:left}
+.callbtn{display:inline-flex;align-items:center;gap:10px;background:var(--pine);color:var(--bone);font-size:13.5px;font-weight:600;padding:12px 22px;border-radius:999px;transition:background .3s var(--ease),transform .3s var(--ease)}
+.callbtn:hover{background:var(--ink);transform:translateY(-1px)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:7px}
+.burger span{display:block;width:24px;height:1.5px;background:var(--ink);transition:transform .35s var(--ease),opacity .35s}
+.mobilemenu{display:none}
+
+/* hero */
+.hero{padding-top:72px;position:relative}
+.hero-grid{display:grid;grid-template-columns:56px 1fr 42%;min-height:calc(100svh - 72px)}
+.rail{border-right:1px solid var(--line);display:flex;align-items:flex-end;justify-content:center;padding-bottom:40px}
+.rail p{writing-mode:vertical-rl;transform:rotate(180deg);font-size:10.5px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--moss);white-space:nowrap}
+.hero-copy{display:flex;flex-direction:column;justify-content:center;padding:64px clamp(24px,4vw,64px) 64px clamp(24px,3.5vw,56px)}
+.hero-copy .eyebrow{margin-bottom:28px}
+h1{font-size:clamp(46px,6.4vw,96px)}
+.hero-copy .lede{margin-top:30px}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:42px}
+.cta{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:var(--bone);font-weight:600;font-size:15px;padding:17px 30px;border-radius:999px;transition:background .3s var(--ease),transform .3s var(--ease)}
+.cta:hover{background:var(--pine);transform:translateY(-2px)}
+.cta .arr{transition:transform .3s var(--ease)}
+.cta:hover .arr{transform:translateX(4px)}
+.textlink{font-weight:600;font-size:15px;border-bottom:1px solid var(--brass);padding-bottom:3px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:56px;padding-top:26px;border-top:1px solid var(--line);font-size:13px;color:rgba(22,36,31,.72)}
+.hero-meta strong{color:var(--ink);font-weight:600}
+.hero-media{position:relative;overflow:hidden}
+.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.hero-media figcaption{position:absolute;left:0;bottom:0;background:var(--bone);padding:14px 22px;font-size:12px;font-weight:500;letter-spacing:.04em}
+.hero-media figcaption b{color:var(--brass);font-weight:600}
+
+/* marquee strip */
+.strip{background:var(--pine);color:var(--bone);overflow:hidden;padding:18px 0}
+.strip-track{display:flex;gap:56px;width:max-content;animation:slide 36s linear infinite;font-family:var(--serif);font-size:19px;font-style:italic;white-space:nowrap}
+.strip-track span{display:flex;align-items:center;gap:56px}
+.strip-track i{width:6px;height:6px;border-radius:50%;background:var(--brass);flex:none}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:clamp(84px,10vw,148px) 0}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:end;margin-bottom:clamp(48px,6vw,80px)}
+.sec-head .eyebrow{margin-bottom:20px}
+.sec-head .lede{justify-self:end}
+
+/* treatments index */
+.treatments{background:var(--paper)}
+.trow{display:grid;grid-template-columns:72px 1fr 1.1fr 48px;gap:28px;align-items:center;padding:34px 12px;border-top:1px solid var(--line);transition:background .35s var(--ease),padding .35s var(--ease)}
+.trow:last-child{border-bottom:1px solid var(--line)}
+.trow:hover{background:var(--bone);padding-left:24px}
+.tnum{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--brass)}
+.trow h3{font-size:clamp(24px,2.6vw,36px)}
+.trow p{color:rgba(22,36,31,.72);font-size:15px;max-width:30em}
+.tgo{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-size:17px;transition:background .3s var(--ease),color .3s var(--ease),transform .3s var(--ease)}
+.trow:hover .tgo{background:var(--pine);color:var(--bone);transform:rotate(-45deg)}
+
+/* implants split */
+.split{display:grid;grid-template-columns:44% 1fr;gap:clamp(40px,6vw,96px);align-items:center}
+.split-media{position:relative}
+.split-media img.main{width:100%;aspect-ratio:4/5;object-fit:cover}
+.split-media .tag{position:absolute;right:-18px;bottom:36px;background:var(--ink);color:var(--bone);padding:20px 24px;max-width:240px}
+.split-media .tag b{font-family:var(--serif);font-weight:400;font-size:21px;display:block;line-height:1.25}
+.split-media .tag span{font-size:12.5px;color:rgba(244,241,234,.75)}
+.split-copy .eyebrow{margin-bottom:20px}
+.split-copy h2{margin-bottom:26px}
+.steps{margin-top:44px;border-top:1px solid var(--line)}
+.step{display:grid;grid-template-columns:52px 1fr;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
+.step b{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--brass);font-size:17px}
+.step h3{font-size:20px;margin-bottom:5px}
+.step p{font-size:14.5px;color:rgba(22,36,31,.72);max-width:32em}
+
+/* doctor */
+.doctor{background:var(--pine);color:var(--bone)}
+.doctor .eyebrow{color:#d8b078}
+.doctor h2 em{color:#b9cdc2}
+.doctor-grid{display:grid;grid-template-columns:1fr 38%;gap:clamp(40px,6vw,96px);align-items:center}
+.doctor .lede{color:rgba(244,241,234,.8);margin-top:26px}
+.doctor-media img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:64px;border-top:1px solid var(--line-light)}
+.fact{padding:28px 28px 4px 0}
+.fact+.fact{border-left:1px solid var(--line-light);padding-left:28px}
+.fact b{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3vw,40px);display:block;line-height:1.1}
+.fact span{font-size:13px;color:rgba(244,241,234,.7)}
+
+/* visit */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px)}
+.hours{border-top:1px solid var(--line);margin-top:40px}
+.hours div{display:flex;justify-content:space-between;gap:24px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+.hours dt{color:rgba(22,36,31,.72)}
+.hours dd{font-weight:600}
+.contact-lines{margin-top:40px;display:grid;gap:6px}
+.contact-lines a{font-family:var(--serif);font-size:clamp(24px,2.8vw,38px);line-height:1.3;width:fit-content;border-bottom:1px solid transparent;transition:border-color .3s}
+.contact-lines a:hover{border-bottom-color:var(--brass)}
+form.enquiry{background:var(--paper);border:1px solid var(--line);padding:clamp(28px,3.5vw,44px)}
+form.enquiry h3{font-size:28px;margin-bottom:8px}
+form.enquiry>p{font-size:14px;color:rgba(22,36,31,.72);margin-bottom:28px}
+.field{margin-bottom:20px}
+label{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--moss);margin-bottom:9px}
+input,select,textarea{width:100%;font:inherit;font-size:15.5px;color:var(--ink);background:var(--bone);border:1px solid var(--line);border-radius:0;padding:14px 16px;transition:border-color .25s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--pine)}
+textarea{resize:vertical;min-height:104px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.submit{width:100%;border:0;cursor:pointer;justify-content:center;margin-top:6px}
+.form-note{font-size:12.5px;color:rgba(22,36,31,.6);margin-top:16px;text-align:center}
+
+/* footer */
+footer{background:var(--ink);color:var(--bone);padding:72px 0 36px}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:48px;padding-bottom:56px;border-bottom:1px solid var(--line-light)}
+footer .wordmark{font-size:30px}
+footer .wordmark small{color:#b9cdc2}
+.foot-grid h4{font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#d8b078;margin-bottom:18px}
+.foot-grid ul{list-style:none;display:grid;gap:10px;font-size:14.5px;color:rgba(244,241,234,.82)}
+.foot-grid a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.foot-base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 32px;padding-top:28px;font-size:12.5px;color:rgba(244,241,234,.55)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .strip-track{animation:none}
+  *{transition:none!important}
+}
+
+/* tablet */
+@media (max-width:1020px){
+  .hero-grid{grid-template-columns:1fr;min-height:0}
+  .rail{display:none}
+  .hero-copy{padding:56px var(--pad) 48px}
+  .hero-media{height:62svh;min-height:420px}
+  .split,.doctor-grid,.visit-grid{grid-template-columns:1fr}
+  .split-media{max-width:560px}
+  .doctor-media{max-width:480px}
+  .sec-head{grid-template-columns:1fr}
+  .sec-head .lede{justify-self:start}
+}
+/* mobile */
+@media (max-width:760px){
+  nav.main,.bar .callbtn{display:none}
+  .burger{display:flex}
+  .mobilemenu{display:block;position:fixed;inset:72px 0 auto 0;z-index:49;background:var(--bone);border-bottom:1px solid var(--line);padding:12px var(--pad) 28px;transform:translateY(-110%);transition:transform .45s var(--ease)}
+  .mobilemenu.open{transform:none}
+  .mobilemenu a{display:block;font-family:var(--serif);font-size:30px;padding:13px 0;border-bottom:1px solid var(--line)}
+  .mobilemenu a:last-child{border-bottom:0;color:var(--pine)}
+  .bar{height:64px}
+  .hero{padding-top:64px}
+  h1{font-size:clamp(42px,12.5vw,58px)}
+  .hero-copy{padding:44px var(--pad) 40px}
+  .hero-actions{flex-direction:column;align-items:stretch;gap:16px}
+  .cta{justify-content:center;padding:18px 24px}
+  .textlink{align-self:center}
+  .hero-meta{gap:10px 24px;margin-top:40px}
+  .hero-media{height:54svh;min-height:360px}
+  .trow{grid-template-columns:40px 1fr 40px;gap:16px;padding:26px 4px}
+  .trow p{grid-column:2/3}
+  .tgo{width:38px;height:38px}
+  .split-media .tag{right:16px;bottom:16px}
+  .facts{grid-template-columns:1fr}
+  .fact{padding:22px 0 2px}
+  .fact+.fact{border-left:0;border-top:1px solid var(--line-light);padding-left:0}
+  .frow{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr;gap:36px}
+  section{padding:72px 0}
+}
+</style>
+</head>
+<body>
+
+<header id="header">
+  <div class="wrap bar">
+    <a class="wordmark" href="#top" aria-label="Kings Avenue Dental Surgery, home">Kings Avenue<small>Dental Surgery · Muswell Hill</small></a>
+    <nav class="main" aria-label="Main">
+      <a href="#treatments">Treatments</a>
+      <a href="#implants">Implants</a>
+      <a href="#practice">The practice</a>
+      <a href="#visit">Visit us</a>
+    </nav>
+    <a class="callbtn" href="tel:+442088835470">020 8883 5470</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobilemenu"><span></span><span></span></button>
+  </div>
+</header>
+<nav class="mobilemenu" id="mobilemenu" aria-label="Mobile">
+  <a href="#treatments">Treatments</a>
+  <a href="#implants">Implants</a>
+  <a href="#practice">The practice</a>
+  <a href="#visit">Visit us</a>
+  <a href="tel:+442088835470">Call 020 8883 5470</a>
+</nav>
+
+<main id="top">
+  <div class="hero">
+    <div class="hero-grid">
+      <div class="rail" aria-hidden="true"><p>41 Kings Avenue — London N10</p></div>
+      <div class="hero-copy">
+        <p class="eyebrow">Implants · Invisalign · Cosmetic dentistry</p>
+        <h1>A quieter kind<br>of <em>dentistry,</em><br>in Muswell Hill.</h1>
+        <p class="lede">Kings Avenue Dental Surgery replaces missing teeth, straightens smiles and repairs worn ones, with unhurried appointments and a plan explained in plain English before anything begins.</p>
+        <div class="hero-actions">
+          <a class="cta" href="#visit">Book an appointment <span class="arr" aria-hidden="true">→</span></a>
+          <a class="textlink" href="#treatments">Explore treatments</a>
+        </div>
+        <div class="hero-meta">
+          <span><strong>41 Kings Avenue</strong>, London N10 1PA</span>
+          <span>Mon–Thu <strong>9.00–5.30</strong> · Fri <strong>9.00–4.00</strong></span>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=1400&q=80&auto=format&fit=crop" alt="A dentist at work in a calm, modern surgery" fetchpriority="high">
+        <figcaption><b>Now welcoming</b> new patients in N10</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="strip" aria-hidden="true">
+    <div class="strip-track" id="stripTrack">
+      <span>Dental implants <i></i> Invisalign <i></i> Crowns &amp; veneers <i></i> Teeth whitening <i></i> Implant dentures <i></i> Smile repair <i></i></span>
+    </div>
+  </div>
+
+  <section class="treatments" id="treatments">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">Treatments</p>
+          <h2>Start with the tooth<br>that <em>bothers you.</em></h2>
+        </div>
+        <p class="lede">Most patients arrive with one thing in mind: a gap, a chip, a smile they cover in photographs. Tell us that one thing first. The rest of the plan follows from it.</p>
+      </div>
+      <div>
+        <a class="trow reveal" href="#visit">
+          <span class="tnum">01</span>
+          <h3>Dental implants</h3>
+          <p>A fixed replacement for a missing tooth, planned and placed here in Muswell Hill, so eating and speaking feel ordinary again.</p>
+          <span class="tgo" aria-hidden="true">→</span>
+        </a>
+        <a class="trow reveal" href="#visit">
+          <span class="tnum">02</span>
+          <h3>Invisalign</h3>
+          <p>Clear aligners that straighten crooked teeth discreetly, without brackets, wires or giving up the foods you like.</p>
+          <span class="tgo" aria-hidden="true">→</span>
+        </a>
+        <a class="trow reveal" href="#visit">
+          <span class="tnum">03</span>
+          <h3>Crowns &amp; veneers</h3>
+          <p>Broken, worn or heavily filled teeth rebuilt and shaded to sit naturally alongside the teeth around them.</p>
+          <span class="tgo" aria-hidden="true">→</span>
+        </a>
+        <a class="trow reveal" href="#visit">
+          <span class="tnum">04</span>
+          <h3>Teeth whitening</h3>
+          <p>A brighter shade, matched to your teeth rather than a chart, for a result that still looks like you.</p>
+          <span class="tgo" aria-hidden="true">→</span>
+        </a>
+        <a class="trow reveal" href="#visit">
+          <span class="tnum">05</span>
+          <h3>Implant dentures</h3>
+          <p>Dentures held firmly by implants, so they stay put when you eat, laugh and talk.</p>
+          <span class="tgo" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="implants">
+    <div class="wrap split">
+      <div class="split-media reveal">
+        <img class="main" src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=1100&q=80&auto=format&fit=crop" alt="Close, careful dental treatment under bright light" loading="lazy">
+        <div class="tag"><b>Planned, placed &amp; restored</b><span>under one roof in N10</span></div>
+      </div>
+      <div class="split-copy reveal">
+        <p class="eyebrow">Dental implants</p>
+        <h2>One missing tooth<br>changes <em>everything</em><br>around it.</h2>
+        <p class="lede">Neighbouring teeth drift. Bite pressure shifts. Foods quietly leave the menu. An implant replaces the root as well as the crown, which is why it protects the teeth either side.</p>
+        <div class="steps">
+          <div class="step"><b>i.</b><div><h3>Assessment</h3><p>We examine the gap, the bone and the bite, then talk through whether an implant is right for you at all.</p></div></div>
+          <div class="step"><b>ii.</b><div><h3>Placement</h3><p>The implant is placed under local anaesthetic, in a single appointment, with aftercare explained before you leave.</p></div></div>
+          <div class="step"><b>iii.</b><div><h3>Your new tooth</h3><p>Once healed, a crown is fitted and shaded to blend in. Then it is simply a tooth again.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="doctor" id="practice">
+    <div class="wrap">
+      <div class="doctor-grid">
+        <div class="reveal">
+          <p class="eyebrow">The practice</p>
+          <h2>Experience you can<br><em>hear</em> in the room.</h2>
+          <p class="lede">Implant treatment at Kings Avenue is led by Dr Gary Cohen, who trained at the Eastman Dental Institute and has placed implants for over twenty years. That depth of experience shows up as calm: fewer surprises, honest timelines, and no treatment you do not need.</p>
+          <p class="lede">We are a neighbourhood practice on a residential avenue in Muswell Hill, and we intend to stay that way. You will see familiar faces, and your notes will not be a stranger to whoever treats you.</p>
+        </div>
+        <div class="doctor-media reveal">
+          <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=1000&q=80&auto=format&fit=crop" alt="Portrait of a clinician in a bright practice" loading="lazy">
+        </div>
+      </div>
+      <div class="facts reveal">
+        <div class="fact"><b>20+ years</b><span>of implant experience</span></div>
+        <div class="fact"><b>Eastman</b><span>Dental Institute trained</span></div>
+        <div class="fact"><b>N10</b><span>Muswell Hill, North London</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap visit-grid">
+      <div class="reveal">
+        <p class="eyebrow">Visit us</p>
+        <h2 style="margin-top:20px">41 Kings Avenue,<br><em>Muswell Hill.</em></h2>
+        <div class="contact-lines">
+          <a href="tel:+442088835470">020 8883 5470</a>
+          <a href="mailto:dentistsgsc@aol.com">dentistsgsc@aol.com</a>
+        </div>
+        <dl class="hours">
+          <div><dt>Monday – Thursday</dt><dd>9.00 am – 5.30 pm</dd></div>
+          <div><dt>Friday</dt><dd>9.00 am – 4.00 pm</dd></div>
+          <div><dt>Saturday – Sunday</dt><dd>Closed</dd></div>
+        </dl>
+        <p class="lede" style="margin-top:32px;font-size:15px">Kings Avenue Dental Surgery, 41 Kings Avenue, Muswell Hill, London N10 1PA. Call us, or send the form and we will reply during opening hours.</p>
+      </div>
+      <form class="enquiry reveal" id="enquiry" novalidate>
+        <h3>Request an appointment</h3>
+        <p>Tell us what you would like to fix. We reply by email, usually the same working day.</p>
+        <div class="frow">
+          <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+        </div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="treatment">I would like to</label>
+          <select id="treatment" name="treatment">
+            <option>Book an appointment</option>
+            <option>Replace missing teeth</option>
+            <option>Straighten my teeth</option>
+            <option>Fix a chipped or broken tooth</option>
+            <option>Replace crowns or veneers</option>
+            <option>Have whiter teeth</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field"><label for="message">Anything we should know</label><textarea id="message" name="message" placeholder="A sentence or two is plenty."></textarea></div>
+        <button class="cta submit" type="submit">Send enquiry <span class="arr" aria-hidden="true">→</span></button>
+        <p class="form-note" id="formNote">Opens your email app with the message ready to send.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="wordmark">Kings Avenue<small>Dental Surgery · Muswell Hill</small></p>
+        <p style="margin-top:22px;max-width:26em;color:rgba(244,241,234,.72);font-size:14.5px">Implants, Invisalign and cosmetic dentistry at 41 Kings Avenue, London N10 1PA.</p>
+      </div>
+      <div>
+        <h4>Treatments</h4>
+        <ul>
+          <li><a href="#implants">Dental implants</a></li>
+          <li><a href="#treatments">Invisalign</a></li>
+          <li><a href="#treatments">Crowns &amp; veneers</a></li>
+          <li><a href="#treatments">Teeth whitening</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+442088835470">020 8883 5470</a></li>
+          <li><a href="mailto:dentistsgsc@aol.com">dentistsgsc@aol.com</a></li>
+          <li><a href="https://www.instagram.com/kingsavenuedental/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/kingsavenuedentalpractice" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© 2026 Kings Avenue Dental Surgery</span>
+      <span>Concept redesign prepared by AIVIZED. Not the practice’s live website.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var header=document.getElementById('header');
+  function onScroll(){header.classList.toggle('scrolled',window.scrollY>24);}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  var burger=document.getElementById('burger'),menu=document.getElementById('mobilemenu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'Close menu':'Open menu');
+  });
+  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){
+    menu.classList.remove('open');burger.setAttribute('aria-expanded','false');
+  });});
+
+  var track=document.getElementById('stripTrack');
+  track.innerHTML+=track.innerHTML;
+
+  if('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+    },{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+  }
+
+  document.getElementById('enquiry').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var name=document.getElementById('name').value.trim();
+    var email=document.getElementById('email').value.trim();
+    var note=document.getElementById('formNote');
+    if(!name||!email||email.indexOf('@')<0){
+      note.textContent='Please add your name and a valid email so we can reply.';
+      note.style.color='#a34929';
+      return;
+    }
+    var phone=document.getElementById('phone').value.trim();
+    var treatment=document.getElementById('treatment').value;
+    var message=document.getElementById('message').value.trim();
+    var body='Name: '+name+'\nEmail: '+email+(phone?'\nPhone: '+phone:'')+'\nI would like to: '+treatment+(message?'\n\n'+message:'');
+    window.location.href='mailto:dentistsgsc@aol.com?subject='+encodeURIComponent('Appointment enquiry — '+treatment)+'&body='+encodeURIComponent(body);
+    note.textContent='Your email app should now open with the enquiry ready to send.';
+    note.style.color='';
+  });
+})();
+</script>
+</body>
+</html>
